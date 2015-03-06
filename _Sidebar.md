@@ -1,0 +1,1 @@
+Sesruc is an adventure/platformer game written entirely in python using curses.
