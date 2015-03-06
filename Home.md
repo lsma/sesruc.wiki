@@ -12,7 +12,7 @@ This is a simple adventure/platformer game written entirely in python.  It uses 
 
 ---
 
-For general help on gameplay, see [this]() section of the wiki.
+For general help on gameplay, see [this](https://github.com/lsma/sesruc.wiki.git) section of the wiki.
 
 ---
 
